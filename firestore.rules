@@ -72,7 +72,7 @@ service cloud.firestore {
       // Staff see all students; parents see only their own children.
       allow read: if isAdmin() || isTeacher() ||
         (isApproved() && (resource.data.parentId == request.auth.uid ||
-          (resource.data.parentIds is list && request.auth.uid in resource.data.parentIds)));
+          request.auth.uid in resource.data.parentIds));
       // Allow authenticated users to create (for admin-created students where session switches)
       allow create: if request.auth != null;
       allow update, delete: if isAdmin();
