@@ -1,4 +1,4 @@
-package com.schoolapp.mayuri;
+package com.mayurikidsvilla.app;
 
 import com.getcapacitor.BridgeActivity;
 

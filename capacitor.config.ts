@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.schoolapp.mayuri',
+  appId: 'com.mayurikidsvilla.app',
   appName: 'Mayuri Kids Villa',
   webDir: 'dist',
   // Load the live hosted web app instead of the bundle baked into the APK, so
